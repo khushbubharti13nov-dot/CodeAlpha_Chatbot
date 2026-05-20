@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Chatbot — CodeAlpha</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="app">
+  <div class="page-header">
+    <div class="header-icon">&#129302;</div>
+    <div>
+      <h1>CodeAlpha AI Chatbot</h1>
+      <p>Retrieval-based + Generative AI — Cloud Computing Internship Task 4</p>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-row">
+    <div class="stat"><div class="stat-n blue" id="s-msgs">1</div><div class="stat-l">Messages</div></div>
+    <div class="stat"><div class="stat-n green" id="s-matched">0</div><div class="stat-l">Pattern hits</div></div>
+    <div class="stat"><div class="stat-n amber" id="s-ai">0</div><div class="stat-l">AI responses</div></div>
+  </div>
+
+  <!-- Chat window -->
+  <div class="chat-window">
+    <div class="chat-body" id="chat-body"></div>
+
+    <!-- Suggestion chips -->
+    <div class="suggestions" id="chips-row"></div>
+
+    <!-- Input -->
+    <div class="chat-input-row">
+      <input type="text" id="chat-input" placeholder="Ask me anything about cloud computing..."
+             onkeydown="if(event.key==='Enter')sendMsg()">
+      <button class="send-btn" id="send-btn" onclick="sendMsg()">&#9658; Send</button>
+      <button class="clear-btn" onclick="clearChat()">&#128465;</button>
+    </div>
+  </div>
+
+  <div class="api-note">
+    <strong>Note:</strong> For AI responses, add your Anthropic API key in <code>script.js</code> (variable: <code>API_KEY</code>).
+    Pattern-based responses work offline without any key.
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
